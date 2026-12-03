@@ -63,9 +63,9 @@ menus:
       url: "https://github.com/nicholas-fedor"
       params:
         icon: github
-    - name: Twitter
+    - name: X
       weight: 2
-      url: "https://twitter.com/NickFedor_"
+      url: "https://x.com/thenickfedor"
       params:
         icon: x-twitter
     - name: Reddit
