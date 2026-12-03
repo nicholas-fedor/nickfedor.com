@@ -6,6 +6,14 @@ This is the source repository for [nickfedor.com](https://nickfedor.com/), which
 
 Follow Hextra's [guide](https://imfing.github.io/hextra/docs/getting-started/) for creating a new project and setup Hextra as a Hugo module.
 
+## Hextra Version
+
+The `require` line for `github.com/imfing/hextra` in `go.mod` pins the Hextra version that every build uses.
+
+Clean up `go.mod` and `go.sum` with `hugo mod tidy`, never `go mod tidy`.
+No Go code imports Hextra, so `go mod tidy` deletes the pin.
+For the same reason, the Renovate configuration does not run `go mod tidy` after its updates.
+
 ## Deployment
 
 The site is built and deployed on [Cloudflare Pages](https://pages.cloudflare.com/).
