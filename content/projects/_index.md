@@ -16,6 +16,10 @@ Here are the projects that I build and maintain.
 - [EUI-64 Calculator](https://github.com/nicholas-fedor/eui64-calculator) - A containerized web app for calculating EUI-64 IPv6 addresses.
 - [Outtake](https://github.com/PapagoLabs/outtake) - A web app that cuts video clips, GIFs, and screenshots from [Plex](https://www.plex.tv) libraries.
 
+## Terminal Apps
+
+- [gofi](https://github.com/nicholas-fedor/gofi) - A terminal music player.
+
 ## CLI Tools
 
 - [Go Binary Remover](https://github.com/nicholas-fedor/go-remove) - A cross-platform CLI tool for removing Go binaries.

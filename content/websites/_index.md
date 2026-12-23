@@ -16,6 +16,7 @@ Here are some websites that I've built.
 - [AdGuard Home CLI](https://agh-cli.nickfedor.com/)
 - [Cloudflare API Token Generator](https://gogeneratecftoken.nickfedor.com/)
 - [gpsu](https://gpsu.nickfedor.com/)
+- [gofi](https://gofi.nickfedor.com/)
 - [Git OAuth Credential Helper](https://git-credential-oauth.nickfedor.com/)
 - [Clankerwatch](https://clankerwatch.nickfedor.com/)
 - [Outtake](https://outtake.papagolabs.com/)
